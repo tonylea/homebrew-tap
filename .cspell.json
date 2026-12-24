@@ -3,6 +3,6 @@
   "language": "en-GB",
   "useGitignore": true,
   "dictionaries": ["softwareTerms"],
-  "ignorePaths": [".git/**", ".husky/**", "node_modules/**", "package-lock.json"],
+  "ignorePaths": [".git/**", ".husky/**", "node_modules/**", "CHANGELOG.md", "package-lock.json"],
   "words": ["homelab", "libexec", "tonylea"]
 }

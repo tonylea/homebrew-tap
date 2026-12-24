@@ -1,6 +1,6 @@
 {
   "globs": ["**/*.md"],
-  "ignores": ["**/node_modules/**/*"],
+  "ignores": ["**/CHANGELOG.md", "**/node_modules/**/*"],
   "gitignore": true,
   "config": {
     "MD013": false
