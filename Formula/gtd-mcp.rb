@@ -4,7 +4,6 @@ class GtdMcp < Formula
   url "https://github.com/tonylea/gtd-mcp/releases/download/v0.1.0/gtd-0.1.0.tgz"
   sha256 "98ea050ceceda233114e480435f65e9ff35592f0c37555d633976582915de423"
 
-  depends_on :macos
   depends_on "node"
 
   def install
