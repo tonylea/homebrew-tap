@@ -1,0 +1,8 @@
+{
+  "version": "0.2",
+  "language": "en-GB",
+  "useGitignore": true,
+  "dictionaries": ["softwareTerms"],
+  "ignorePaths": [".git/**", ".husky/**", "node_modules/**", "package-lock.json"],
+  "words": ["libexec", "tonylea"]
+}
