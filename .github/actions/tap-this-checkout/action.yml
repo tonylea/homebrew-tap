@@ -1,0 +1,11 @@
+name: Tap this checkout
+description: Links the checked-out tap into Homebrew as tonylea/tap, so brew reads the formulae under review rather than the tap's main.
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        tap_dir="$(brew --repository)/Library/Taps/tonylea/homebrew-tap"
+        mkdir -p "$(dirname "$tap_dir")"
+        ln -s "$GITHUB_WORKSPACE" "$tap_dir"
