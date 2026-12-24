@@ -4,5 +4,5 @@
   "useGitignore": true,
   "dictionaries": ["softwareTerms"],
   "ignorePaths": [".git/**", ".husky/**", "node_modules/**", "package-lock.json"],
-  "words": ["libexec", "tonylea"]
+  "words": ["homelab", "libexec", "tonylea"]
 }
