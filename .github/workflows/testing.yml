@@ -1,0 +1,28 @@
+name: Testing
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  HOMEBREW_NO_AUTO_UPDATE: "1"
+
+jobs:
+  gtd-mcp:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/set-up-homebrew-with-this-tap
+      - run: brew install tonylea/tap/gtd-mcp
+      - run: brew test tonylea/tap/gtd-mcp
+
+  testing:
+    needs: [gtd-mcp]
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Every testing job passed
+        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: exit 1

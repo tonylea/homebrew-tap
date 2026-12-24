@@ -1,0 +1,24 @@
+{
+  "name": "homebrew-tap",
+  "version": "1.0.0",
+  "description": "Linting, commit checks and versioning for the Homebrew tap",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonylea/homebrew-tap.git"
+  },
+  "scripts": {
+    "prepare": "husky",
+    "release": "commit-and-tag-version"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.2.4",
+    "@commitlint/config-conventional": "21.2.4",
+    "@secretlint/secretlint-rule-preset-recommend": "13.1.0",
+    "commit-and-tag-version": "13.3.0",
+    "cspell": "10.4.1",
+    "husky": "9.1.7",
+    "markdownlint-cli2": "0.24.0",
+    "secretlint": "13.1.0"
+  }
+}
