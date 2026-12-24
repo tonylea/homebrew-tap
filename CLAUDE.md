@@ -10,7 +10,7 @@ The Homebrew tap `tonylea/tap`: one formula per tool in `Formula/<tool>.rb`, ins
 
 ## Docs
 
-Read a doc only when the task is in its area.
+Read a doc only when the task is in its area. Any other task leaves it unread.
 
 - `docs/adding-a-formula.md`: only when adding a formula or changing a description.
 - `docs/testing.md`: only when writing or changing a formula's test, or changing CI.
