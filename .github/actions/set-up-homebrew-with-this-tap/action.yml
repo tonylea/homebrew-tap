@@ -1,11 +1,15 @@
-name: Tap this checkout
-description: Links the checked-out tap into Homebrew as tonylea/tap and trusts it, so brew loads the formulae under review rather than the tap's main.
+name: Set up Homebrew with this tap
+description: Puts the runner's Homebrew on PATH, then links the checked-out tap in as tonylea/tap and trusts it, so brew loads the formulae under review rather than the tap's main.
 
 runs:
   using: composite
   steps:
     - shell: bash
+      env:
+        LINUXBREW_BIN: /home/linuxbrew/.linuxbrew/bin
       run: |
+        echo "$LINUXBREW_BIN" >> "$GITHUB_PATH"
+        export PATH="$LINUXBREW_BIN:$PATH"
         tap_dir="$(brew --repository)/Library/Taps/tonylea/homebrew-tap"
         mkdir -p "$(dirname "$tap_dir")"
         ln -s "$GITHUB_WORKSPACE" "$tap_dir"

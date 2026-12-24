@@ -14,10 +14,10 @@ jobs:
     uses: tonylea/ci-templates/.github/workflows/linting-common.yml@v2.1.0
 
   formulae:
-    runs-on: macos-15
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/tap-this-checkout
+      - uses: ./.github/actions/set-up-homebrew-with-this-tap
       - run: brew style tonylea/tap
       - run: brew audit --strict --online --tap tonylea/tap
 
