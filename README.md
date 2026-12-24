@@ -7,5 +7,4 @@ brew tap tonylea/tap
 brew install tonylea/tap/<formula>
 ```
 
-`brew upgrade` picks up new versions: each tool's release pushes its
-formula bump here.
+`brew upgrade` picks up new versions: each tool's release pushes its formula bump here.

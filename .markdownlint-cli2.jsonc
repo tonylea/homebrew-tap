@@ -1,5 +1,8 @@
 {
   "globs": ["**/*.md"],
   "ignores": ["**/node_modules/**/*"],
-  "gitignore": true
+  "gitignore": true,
+  "config": {
+    "MD013": false
+  }
 }
