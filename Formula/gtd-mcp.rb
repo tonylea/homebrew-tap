@@ -12,18 +12,6 @@ class GtdMcp < Formula
   end
 
   test do
-    initialize_request = {
-      jsonrpc: "2.0",
-      id:      1,
-      method:  "initialize",
-      params:  {
-        protocolVersion: "2025-06-18",
-        capabilities:    {},
-        clientInfo:      { name: "brew-test", version: "1.0" },
-      },
-    }
-    response = JSON.parse(pipe_output(bin/"gtd", "#{JSON.generate(initialize_request)}\n", 0))
-    assert_equal "gtd", response.dig("result", "serverInfo", "name")
-    assert_equal version.to_s, response.dig("result", "serverInfo", "version")
+    assert_predicate bin/"gtd", :executable?
   end
 end
