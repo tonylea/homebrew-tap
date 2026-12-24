@@ -4,6 +4,7 @@ Homebrew formulae for installing and updating this account's command-line tools.
 
 ```sh
 brew tap tonylea/tap
+brew trust --tap tonylea/tap
 brew install tonylea/tap/<formula>
 ```
 
