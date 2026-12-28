@@ -1,6 +1,6 @@
 {
   "name": "homebrew-tap",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Linting, commit checks and versioning for the Homebrew tap",
   "private": true,
   "repository": {

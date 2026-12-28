@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.1.0](https://github.com/tonylea/homebrew-tap/compare/v1.0.0...v1.1.0) (2026-12-28)
+
+### Features
+
+* **gtd-mcp:** 1.0.0 ([8126862](https://github.com/tonylea/homebrew-tap/commit/812686230ca770bf62093d1d956277995ea3c408))
+
 ## 1.0.0 (2026-12-24)
 
 ### Features
